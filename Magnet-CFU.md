@@ -1,12 +1,9 @@
 # Tools
 
-
-* PyQt6 / PyQt5
-* pyqt6-tools / pyqt5-tools
-* zhinst.toolkit (LabOne)
-* pyqtgraph
-
-
+![](https://img.shields.io/badge/PyQt5-blue?style=for-the-circle)
+![](https://img.shields.io/badge/pyqt5--tools-blueviolet?style=for-the-circle) 
+![](https://img.shields.io/badge/zhinst.toolkit-yellow?style=for-the-circle)
+![](https://img.shields.io/badge/pyqtgraph-orange?style=for-the-circle)
 
 # PyQt5
 The GPL version of PyQt5 can be installed from PyPI:
